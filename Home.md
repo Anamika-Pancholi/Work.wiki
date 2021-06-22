@@ -18,3 +18,19 @@ Working as a Consultant technical writer for Information developer’s foundatio
 * Deliverables include PDFs, online helps.
 * Contributing towards improving the product UI/UX.
 ***
+* Worked as an Assistant professor cum Instruction designer for the Department of Electronics at RNCET (KUK University).
+* Worked as a Lecturer in the Department of Electronics Engineering, GPC Pratapgarh, Rajasthan.
+****
+## ACADEMIC PROFILE
+* M.tech in VLSI, Indira Gandhi Delhi Technical University, Delhi, ( 2014-16 ).
+* Bachelor in Engineering in Electronics and Telecommunication, MLVETC, Rajasthan Technical University ( 2008-12 ).
+****
+## AREA OF RESEARCH
+* VLSI Low Power Circuit Design Using Various EDA Tools.
+***
+## PAPER PUBLICATION
+* Research Paper “Simulation of high-K dielectric Gate effect on carrier mobility using TCAD
+SILVACO” has been published in “International Conference on Advances in Electrical, Power
+Control, ECE” organized by JNU, New Delhi.
+*  Paper Published in International conference on VLSI, Communication and Networks,(VCAN-2011)
+organized by IET, ALWAR (RAJ.)
