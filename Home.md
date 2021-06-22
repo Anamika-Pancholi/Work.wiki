@@ -10,6 +10,7 @@ Seeking a challenging career associated with a progressive organization that giv
 | Tools | Project Management Tool | Languages | Operating Systems |
 | :----: | :----: | :----: | :----: |
 |FrameMaker, DITA, RoboHelp, Confluence Wiki, Microsoft Office, Visio, SnagIt, Adobe Photoshop | JIRA  | VHDL, Verilog, TCL basics, XML, HTML | Windows XP/ 7/8, UNIX/Linux |    
+***
 ## EXPERIENCE
 Working as a Consultant technical writer for Information developer’s foundation. (4.5 years)
 ### Job Responsibilities in IDF (June 2017–Present)
@@ -34,3 +35,4 @@ SILVACO” has been published in “International Conference on Advances in Elec
 Control, ECE” organized by JNU, New Delhi.
 *  Paper Published in International conference on VLSI, Communication and Networks,(VCAN-2011)
 organized by IET, ALWAR (RAJ.)
+****
