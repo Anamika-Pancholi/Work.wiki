@@ -9,5 +9,5 @@ Seeking a challenging career associated with a progressive organization that giv
 ##TECHNICAL PROFICIENCY
 | Tools | Project Management Tool | Languages | Operating Systems |
 |--------------|-------|----------|----------|
-|:----|:----:|
-|FrameMaker, DITA, RoboHelp, Confluence Wiki, Microsoft Office, Visio, SnagIt, Adobe Photoshop |JIRA | VHDL, Verilog, TCL basics, XML, HTML | Windows XP/ 7/8, UNIX/Linux |
+|:----|:----:|:----:|:----|:---:|
+|FrameMaker, DITA, RoboHelp, Confluence Wiki, Microsoft Office, Visio, SnagIt, Adobe Photoshop |JIRA | VHDL, Verilog, TCL basics, XML, HTML | Windows XP/ 7/8, UNIX/Linux 
