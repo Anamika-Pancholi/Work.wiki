@@ -15,7 +15,7 @@
 ## 8. Select Cash withdrawal.
 ## 9. Select your Account type.
 ![](https://user-images.githubusercontent.com/74230900/123099033-68c24880-d44f-11eb-9cac-332610773717.JPG)
-## 10.Enter Amount
+## 10.Enter your Amount.
 ![](https://user-images.githubusercontent.com/74230900/123099090-78da2800-d44f-11eb-9569-75ddc3ef4bf5.JPG)
 ## 11. Select correct for confirmation.
 ## 12.Select Yes to print transaction receipt.
